@@ -1,0 +1,33 @@
+# Gradle & Android Build Outputs
+.gradle/
+build/
+app/build/
+*/build/
+captures/
+.cxx/
+*.apk
+*.ap_
+*.aab
+*.dex
+*.class
+
+# Local machine configuration
+local.properties
+
+# IntelliJ / Android Studio
+.idea/
+*.iml
+*.ipr
+*.iws
+.DS_Store
+Thumbs.db
+
+# Keystores / Signing
+*.jks
+*.keystore
+
+# Local session memory files
+context.md
+todo.md
+progress.md
+.agent/
